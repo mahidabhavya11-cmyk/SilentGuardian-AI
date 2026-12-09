@@ -1,0 +1,6 @@
+{
+  "name": "SilentGuardian AI",
+  "description": "When you can't ask for help, SilentGuardian checks in. Mobile-first personal safety prototype with SOS countdown, Guardian Check-In, VoiceAlert audio preview, and internal alert inbox.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
